@@ -1,0 +1,109 @@
+{
+    "home": {
+        "availability": "Available for new projects",
+        "headline": "Independent",
+        "highlight": "WordPress",
+        "role": "Developer",
+        "specialty": "Web Designer",
+        "intro": "Hi, I’m Viktor Kovtun. I design and build fast, easy-to-manage WordPress websites for businesses and agencies.",
+        "name": "Viktor Kovtun",
+        "completed": "100+",
+        "success": "100%",
+        "collaboration": "1:1",
+        "reviews_heading": "What clients say",
+        "services_heading": "What can I help you with?",
+        "work_heading": "Selected work",
+        "about_heading": "One person from design to launch.",
+        "insights_heading": "Before a redesign",
+        "pricing_heading": "What will it cost?",
+        "contact_heading": "Let’s talk about your project.",
+        "about": "I’m Viktor, an independent WordPress developer based in Kyiv, Ukraine. When you send feedback, it goes straight to the person designing and building your site.",
+        "about_more": "Have a Figma file? I can start there. If all you have is copy, I’ll work out the layout, typography, colours and imagery with you.",
+        "tools_intro": "The self-service tools are in development. You can request a free review or estimate by email.",
+        "insight": "Export the pages that bring in enquiries and the search terms people use to find them. Keep those URLs wherever possible. If a page moves, redirect its old address to the closest relevant page and test the link before launch.",
+        "pricing": "I quote each project based on the number of unique layouts, the content you already have and the integrations you need. Send me your current URL or a short brief and I’ll outline the scope, timeline and cost.",
+        "insight_title": "Which pages should you keep?",
+        "industries_heading": "A site built around your clients.",
+        "tools_heading": "Get a personal estimate."
+    },
+    "options": {
+        "upwork": "https://www.upwork.com/freelancers/~01a4958bbb029e2894",
+        "contact_email": "admin@tntdevs.com",
+        "contact_label": "Contact",
+        "project_label": "Start a project",
+        "work_label": "View my work",
+        "send_label": "Send message",
+        "profile_label": "View completed projects on Upwork",
+        "review_label": "More reviews on Upwork"
+    },
+    "portfolio": [
+        {
+            "title": "Board North",
+            "project_url": "https://boardnorth.com/",
+            "industry": "AI consulting & training",
+            "description": "WordPress service pages and a workshop booking flow with Stripe payments for groups of up to 12."
+        },
+        {
+            "title": "IES",
+            "project_url": "https://ies.org.ua/",
+            "industry": "Education",
+            "description": "A campaign landing page with separate enquiry and order forms connected to Google Sheets."
+        },
+        {
+            "title": "Arthur J. Madjarian",
+            "project_url": "https://www.madjarian.com/",
+            "industry": "Business advisory",
+            "description": "A boutique advisory site covering mergers, acquisitions, private equity and ESG services."
+        },
+        {
+            "title": "Accelerated Careers Group",
+            "project_url": "https://acceleratedcareersgroup.com/",
+            "industry": "Executive search",
+            "description": "Separate paths for employers and candidates, with job opportunities and compensation research."
+        },
+        {
+            "title": "Oral-Pro",
+            "project_url": "https://www.oral-pro.ch/",
+            "industry": "Dental technology",
+            "description": "A French-language website showcasing the work and services of a Geneva dental laboratory."
+        },
+        {
+            "title": "Inventor School",
+            "project_url": "https://school.inventorschool.org.ua/",
+            "industry": "Education",
+            "description": "A school website for families exploring programmes, admissions and open days in Kyiv."
+        }
+    ],
+    "testimonial": [
+        {
+            "title": "Experienced Web Developer for Custom Widgets and Pop-Ups on Hotel Booking Engine",
+            "quote": "Viktor is great! Qualified, efficient and very flexible to work with. We will recommend him and rehire.",
+            "rating": 5
+        },
+        {
+            "title": "Create an online quiz with auto grading and answer sheets",
+            "quote": "Working with Viktor on our recent project has been exceptional. His skills are top-notch, consistently delivering high-quality work. Viktor's availability and responsiveness made communication a breeze. He always adhered to the project schedule, demonstrating excellent time management. His open and transparent communication style was greatly appreciated, and he was a valuable team player. Thank you, Viktor!",
+            "rating": 5
+        },
+        {
+            "title": "Trucontain.com redesign from existing",
+            "quote": "Simply the best",
+            "rating": 5
+        },
+        {
+            "title": "Basic HTML blocks",
+            "quote": "In 20 years of ecom he is clearly the best",
+            "rating": 5
+        },
+        {
+            "title": "Html production based of a pdf",
+            "quote": "Viktor delivered good work on this html development project and I enjoyed working with him. His communication was top-notch, he met all deadlines, and his skills were reasonably strong. I enjoyed working with Viktor and will likely have additional jobs for him in the future.",
+            "rating": 5
+        },
+        {
+            "title": "Basic HTML blocks",
+            "quote": "Before, during, and after the job, this contractor was and is exceptional. In 20 years, I have never found such a nice, qualified and hardworking individual. I would give 100 stars if I could",
+            "rating": 5
+        }
+    ]
+}

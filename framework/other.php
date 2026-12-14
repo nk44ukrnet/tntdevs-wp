@@ -78,7 +78,10 @@ function show_svg_in_media_library($response)
 //}
 
 function add_google_analytics()
-{ ?>
+{
+    $host = strtolower(explode(':', $_SERVER['HTTP_HOST'] ?? '')[0]);
+    if (!in_array($host, ['tntdevs.com', 'www.tntdevs.com'], true)) return;
+    ?>
     <!-- Google tag (gtag.js) -->
     <script defer src="https://www.googletagmanager.com/gtag/js?id=G-Z2XL0S6254"></script>
     <script>
@@ -91,6 +94,19 @@ function add_google_analytics()
         gtag('js', new Date());
 
         gtag('config', 'G-Z2XL0S6254');
+        document.addEventListener('wpcf7mailsent', () => gtag('event', 'generate_lead'));
+        function trackTntLink(event) {
+            if (event.type === 'auxclick' && event.button !== 1) return;
+            const link = event.target.closest('a[href]');
+            if (!link) return;
+            if (link.protocol === 'mailto:') return gtag('event', 'email_click');
+            if (!['https:', 'http:'].includes(link.protocol)) return;
+            const host = link.hostname.replace(/^www[.]/, '');
+            if (host === 'calendly.com') gtag('event', 'calendly_click');
+            if (host === 'upwork.com') gtag('event', 'upwork_click');
+        }
+        document.addEventListener('click', trackTntLink, true);
+        document.addEventListener('auxclick', trackTntLink, true);
     </script>
 <?php }
 
@@ -135,6 +151,7 @@ add_action('wp_enqueue_scripts', 'remove_block_library_style');
 
 // Disable CF7 assets on pages where CF7 shortcode isn't used
 function disable_cf7_assets() {
+    if (is_front_page() || is_page('contact')) return;
     // Check if CF7 shortcode is not present on the page
     if (!is_singular() || !has_shortcode(get_post()->post_content, 'contact-form-7')) {
         // Dequeue CF7 styles

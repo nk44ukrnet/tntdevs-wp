@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 380" fill="none">
+ <defs><path id="arc" d="M420 10C240-40 275 191 141 167S-5 266 54 341" stroke="#0b545d" stroke-width="2"/></defs>
+ <g opacity=".12"><use href="#arc"/><use href="#arc" x="9" y="9"/><use href="#arc" x="18" y="18"/><use href="#arc" x="27" y="27"/><use href="#arc" x="36" y="36"/><use href="#arc" x="45" y="45"/><use href="#arc" x="54" y="54"/><use href="#arc" x="63" y="63"/><use href="#arc" x="72" y="72"/><use href="#arc" x="81" y="81"/></g>
+ <circle cx="268" cy="117" r="43" fill="#ffce39" opacity=".24"/>
+</svg>

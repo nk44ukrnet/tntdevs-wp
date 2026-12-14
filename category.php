@@ -1,4 +1,8 @@
 <?php
+if (tnt_topic_archive()) {
+    get_template_part('partials/topic-archive');
+    return;
+}
 get_header();
 ?>
 
