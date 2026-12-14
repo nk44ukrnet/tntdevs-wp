@@ -1,7 +1,8 @@
+<noscript><style>#tn-toggle{display:none}#tn-links{display:block!important}</style></noscript>
 <header class="tn">
     <div class="wrap-t">
         <a class="brand" href="<?= esc_url(home_url('/')) ?>" aria-label="TNTdevs home"><?php get_template_part('partials/brand'); ?></a>
-        <button hidden id="tn-toggle" aria-expanded="false" aria-controls="tn-links">Menu</button>
+        <button id="tn-toggle" aria-expanded="false" aria-controls="tn-links">Menu</button>
         <nav id="tn-links" aria-label="Main">
         <?php $groups = tnt_sections();
         foreach (['About','Services','Industries','Portfolio','Free Tools','Insights','Pricing'] as $label):

@@ -46,6 +46,7 @@ while (have_posts()): the_post();
                 <a class="action-t" href="<?= esc_url($button['url']) ?>" target="<?= esc_attr($button['target'] ?: '_self') ?>" rel="noopener"><?= esc_html($button['title']) ?></a>
             <?php endif;
         endforeach ?>
+        <?php if (tnt_is_service($id)) tnt_service_note($id); ?>
         <?php $path = get_post_meta($id, '_tnt_related_path', true);
         $related = $path ? get_page_by_path($path) : null;
         if ($related && is_post_publicly_viewable($related)): ?>

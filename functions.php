@@ -49,3 +49,5 @@ require_once('framework/other.php');
 
 require_once __DIR__ . '/framework/home.php';
 require_once __DIR__ . '/framework/content.php';
+
+require_once __DIR__ . '/framework/discovery.php';

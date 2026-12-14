@@ -111,7 +111,7 @@ summary::-webkit-details-marker{display:none}
 @media(max-width:360px){.tn .brand svg{width:92px}.tn button:after{display:none}.actions{gap:8px}}
 @media(prefers-reduced-motion:no-preference){
 @keyframes arrive{from{opacity:0;transform:translateY(14px)}}
-.intro figure,.intro>div{animation:arrive .55s ease-out}
+@media(min-width:1061px){.intro figure{animation:arrive .55s ease-out}}
 .tn-panel{animation:appear .18s ease-out}
 @keyframes appear{from{opacity:0}}
 }
@@ -284,3 +284,7 @@ body.category:has(.journal-layout){margin:0;background:var(--paper);color:var(--
 .tnt-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin:2rem 0}
 .tnt-tags a{padding:.5rem 1rem;border-radius:2rem;background:#e6f4f3;color:#08444b;font-weight:600;font-size:.9rem;text-decoration:none}
 .tnt-tags a:is(:hover,:focus-visible){background:#0b545d;color:white;text-decoration:underline}
+
+/* Reserve the final header height before deferred JavaScript runs. */
+@media(min-width:1061px){#tn-toggle{display:none}}
+@media(max-width:1060px){#tn-toggle[aria-expanded=false]+#tn-links{display:none}}

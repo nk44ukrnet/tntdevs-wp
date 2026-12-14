@@ -112,31 +112,13 @@ function add_google_analytics()
 
 add_action('wp_footer', 'add_google_analytics', 10);
 
-function add_wp_head_data()
-{
-    ?>
-    <link rel="preload" href="<?php echo get_template_directory_uri() ?>/fonts/montserrat-v26-latin-500.woff2" as="font"
-          type="font/woff2" crossorigin>
-    <link rel="preload" href="<?php echo get_template_directory_uri() ?>/fonts/montserrat-v26-latin-600.woff2" as="font"
-          type="font/woff2" crossorigin>
-    <link rel="preload" href="<?php echo get_template_directory_uri() ?>/fonts/montserrat-v26-latin-700.woff2" as="font"
-          type="font/woff2" crossorigin>
-    <link rel="preload" href="<?php echo get_template_directory_uri() ?>/fonts/montserrat-v26-latin-800.woff2" as="font"
-          type="font/woff2" crossorigin>
-    <link rel="preload" href="<?php echo get_template_directory_uri() ?>/fonts/montserrat-v26-latin-900.woff2" as="font"
-          type="font/woff2" crossorigin>
-    <link rel="preload" href="<?php echo get_template_directory_uri() ?>/fonts/montserrat-v26-latin-regular.woff2"
-          as="font" type="font/woff2" crossorigin>
-    <?php
-    if (is_front_page()) {
-        ?>
-        <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/img/hero.webp" as="image">
-        <link rel="preload" href="<?php echo get_template_directory_uri(); ?>/img/clouds1.webp" as="image">
-        <?php
+// Prioritize the heading and body fonts. The portrait already uses fetchpriority.
+add_action('wp_head', function () {
+    if (!is_front_page()) return;
+    foreach ([800, 500] as $weight) {
+        printf('<link rel="preload" href="%s" as="font" type="font/woff2" crossorigin>', esc_url(get_theme_file_uri("fonts/montserrat-v26-latin-$weight.woff2")));
     }
-}
-
-add_action('wp_head', 'add_wp_head_data', 10);
+}, 2);
 
 function remove_block_library_style()
 {
